@@ -1,0 +1,10 @@
+AIzaSyBQXkWWUx8EwE2rCsS-dypzwzBhbKJKigc
+AIzaSyC0ASLX5opayRxXiz0_k9VyW5QeZHVAtiY
+
+
+pip install langchain-google-genai google-generativeai
+pip install langchain pypdf
+pip install langchain langchain_community langchain-google-genai pypdf faiss-cpu
+streamlit
+
+pip install -U langchain-chroma

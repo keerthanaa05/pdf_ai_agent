@@ -1,0 +1,7 @@
+langchain-google-genai 
+google-generativeai
+langchain
+pypdf
+langchain_community  
+faiss-cpu
+streamlit
